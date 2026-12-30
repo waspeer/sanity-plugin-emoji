@@ -193,7 +193,7 @@ pnpm run watch
 
 ## Dependencies
 
-- `@emoji-mart/react`: Modern emoji picker component
+- `emoji-mart`: Modern emoji picker component
 - `@emoji-mart/data`: Emoji data and search index
 - `@sanity/ui`: Sanity Studio UI components
 

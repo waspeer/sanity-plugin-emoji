@@ -1,5 +1,4 @@
 import data from '@emoji-mart/data'
-import Picker from '@emoji-mart/react'
 import {FaceHappyIcon, TrashIcon} from '@sanity/icons'
 import {Button, Flex, Popover, Stack, Text, useClickOutsideEvent} from '@sanity/ui'
 import {getEmojiDataFromNative, init} from 'emoji-mart'
@@ -7,6 +6,7 @@ import React, {useCallback, useEffect, useState} from 'react'
 import {set, unset} from 'sanity'
 
 import type {EmojiData, EmojiMartProps} from '../types/emoji-mart-types'
+import {Picker} from './Picker'
 
 // Pick only the relevant options we want to expose, excluding theme and other props we don't want to expose
 export type EmojiPickerOptions = Pick<

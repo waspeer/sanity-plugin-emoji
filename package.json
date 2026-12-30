@@ -56,8 +56,9 @@
   },
   "dependencies": {
     "@emoji-mart/data": "^1.1.1",
-    "@emoji-mart/react": "^1.1.1",
+    "@sanity/icons": "^3",
     "@sanity/incompatible-plugin": "^1.0.5",
+    "@sanity/ui": "^3",
     "emoji-mart": "^5.6.0"
   },
   "devDependencies": {
@@ -73,10 +74,10 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "prettier": "^3.8.1",
     "prettier-plugin-packagejson": "^3.0.2",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "sanity": "^5.17.1",
-    "styled-components": "^6.3.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "tsdown": "^0.21.4",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
@@ -87,10 +88,8 @@
     "vitest": "^3.0.0"
   },
   "peerDependencies": {
-    "@sanity/icons": "^3",
-    "@sanity/ui": "^3",
     "react": "^18 || ^19",
-    "sanity": "^3 || ^4 || ^5"
+    "sanity": "^3 || ^4 || ^5 || ^6.27.0 || ^7.0.0"
   },
   "engines": {
     "node": ">=18"
